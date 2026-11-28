@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T21:53:56.608Z",
+  "updatedAt": "2026-11-28T21:42:45.606Z",
   "days": 5,
   "totalItems": 99,
   "photoMissing": [],
@@ -7,7 +7,7 @@
     "국화": {
       "rank": 1,
       "lastDate": "2026-11-28",
-      "qty": 32107,
+      "qty": 31977,
       "avgAmt": 1120,
       "tags": [
         "차분함",
@@ -23,7 +23,7 @@
     "장미": {
       "rank": 2,
       "lastDate": "2026-11-27",
-      "qty": 26568,
+      "qty": 26575,
       "avgAmt": 13933,
       "tags": [
         "로맨틱",
@@ -103,7 +103,7 @@
     "금어초": {
       "rank": 7,
       "lastDate": "2026-11-27",
-      "qty": 4934,
+      "qty": 4927,
       "avgAmt": 3488,
       "tags": [
         "화려함",
@@ -353,24 +353,8 @@
       "photoTitle": "제비고깔속",
       "photoPage": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%B9%84%EA%B3%A0%EA%B9%94%EC%86%8D"
     },
-    "꽃양배추": {
-      "rank": 23,
-      "lastDate": "2026-11-27",
-      "qty": 1467,
-      "avgAmt": 1781,
-      "tags": [
-        "화려함",
-        "축하"
-      ],
-      "meaning": "익살",
-      "shelf": "보통",
-      "tagSource": "ai",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cauliflower.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoTitle": "콜리플라워",
-      "photoPage": "https://ko.wikipedia.org/wiki/%EC%BD%9C%EB%A6%AC%ED%94%8C%EB%9D%BC%EC%9B%8C"
-    },
     "절지": {
-      "rank": 24,
+      "rank": 23,
       "lastDate": "2026-11-27",
       "qty": 1386,
       "avgAmt": 6104,
@@ -386,7 +370,7 @@
       "photoPage": "https://pixabay.com/ko/photos/%EA%B0%9C%EB%AF%B8-%EA%B3%A4%EC%B6%A9-%EB%94%B1%EC%A0%95%EB%B2%8C%EB%A0%88-%EA%B3%A4%EC%B6%A9-9061666/"
     },
     "아미초": {
-      "rank": 25,
+      "rank": 24,
       "lastDate": "2026-11-27",
       "qty": 1382,
       "avgAmt": 5939,
@@ -402,7 +386,7 @@
       "photoPage": "https://pixabay.com/ko/photos/%EB%86%8D%EC%9E%A5-%EC%98%A4%ED%95%98%EC%9D%B4%EC%98%A4-%EC%95%84%EB%AF%B8%EC%89%AC-%ED%95%98%EB%8A%98-1936639/"
     },
     "석죽": {
-      "rank": 26,
+      "rank": 25,
       "lastDate": "2026-11-27",
       "qty": 1370,
       "avgAmt": 5081,
@@ -418,7 +402,7 @@
       "photoPage": "https://pixabay.com/ko/photos/%ED%8C%A8-%EB%9E%AD%EC%9D%B4-%EA%BD%83-%EC%9E%90%EC%97%B0-%EA%B3%B5%EC%9E%A5-%EA%BD%83-3425606/"
     },
     "캐모마일": {
-      "rank": 27,
+      "rank": 26,
       "lastDate": "2026-11-27",
       "qty": 1362,
       "avgAmt": 9123,
@@ -434,7 +418,7 @@
       "photoPage": "https://ko.wikipedia.org/wiki/%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC"
     },
     "스타티스": {
-      "rank": 28,
+      "rank": 27,
       "lastDate": "2026-11-27",
       "qty": 1340,
       "avgAmt": 9613,
@@ -450,7 +434,7 @@
       "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EC%8B%9D%EB%AC%BC-%EC%9D%BC%EB%AA%B0-%EC%95%BC%EC%83%9D%ED%99%94-6201439/"
     },
     "천일홍": {
-      "rank": 29,
+      "rank": 28,
       "lastDate": "2026-11-27",
       "qty": 1338,
       "avgAmt": 9270,
@@ -466,7 +450,7 @@
       "photoPage": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%9D%BC%ED%99%8D"
     },
     "파니쿰": {
-      "rank": 30,
+      "rank": 29,
       "lastDate": "2026-11-27",
       "qty": 1313,
       "avgAmt": 10721,
@@ -480,6 +464,21 @@
       "photo": "images/pixabay-7191740.jpg",
       "photoTitle": "Pixabay (Nennieinszweidrei)",
       "photoPage": "https://pixabay.com/ko/photos/%EC%A0%AC%EC%8A%A4%EB%B6%80%EB%A5%B4%EC%B8%A0-%EC%84%80%EB%AF%B8-%EA%B0%80%EC%A3%BD-7191740/"
+    },
+    "소철": {
+      "rank": 30,
+      "lastDate": "2026-11-27",
+      "qty": 1198,
+      "avgAmt": 2657,
+      "tags": [
+        "차분함"
+      ],
+      "meaning": "강장",
+      "shelf": "보통",
+      "tagSource": "ai",
+      "photo": "images/pixabay-7352037.jpg",
+      "photoTitle": "Pixabay (gustavomourafe)",
+      "photoPage": "https://pixabay.com/ko/photos/%EC%A0%95%EC%9B%90-%EC%A1%B0%EA%B2%BD%EB%90%9C-%EC%A0%95%EC%9B%90-%EA%B3%B5%EC%9B%90-%EC%9E%90%EC%97%B0-7352037/"
     }
   }
 }

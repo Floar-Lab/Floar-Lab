@@ -224,5 +224,12 @@
     "photoPage": "https://pixabay.com/ko/photos/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EB%B9%A8%EA%B0%84-%EA%BD%83-%EC%8B%9D%EB%AC%BC-%EA%BD%83-7577002/",
     "source": "pixabay",
     "foundAt": "2026-11-27T21:53:56.607Z"
+  },
+  "소철": {
+    "photo": "images/pixabay-7352037.jpg",
+    "photoTitle": "Pixabay (gustavomourafe)",
+    "photoPage": "https://pixabay.com/ko/photos/%EC%A0%95%EC%9B%90-%EC%A1%B0%EA%B2%BD%EB%90%9C-%EC%A0%95%EC%9B%90-%EA%B3%B5%EC%9B%90-%EC%9E%90%EC%97%B0-7352037/",
+    "source": "pixabay",
+    "foundAt": "2026-11-28T21:42:45.605Z"
   }
 }
