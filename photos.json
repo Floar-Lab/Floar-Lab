@@ -231,5 +231,19 @@
     "photoPage": "https://pixabay.com/ko/photos/%EC%A0%95%EC%9B%90-%EC%A1%B0%EA%B2%BD%EB%90%9C-%EC%A0%95%EC%9B%90-%EA%B3%B5%EC%9B%90-%EC%9E%90%EC%97%B0-7352037/",
     "source": "pixabay",
     "foundAt": "2026-11-28T21:42:45.605Z"
+  },
+  "해바라기": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sunflower_sky_backdrop.jpg/330px-Sunflower_sky_backdrop.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photoTitle": "해바라기",
+    "photoPage": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%B0%94%EB%9D%BC%EA%B8%B0",
+    "source": "wikipedia",
+    "foundAt": "2026-11-29T21:44:19.348Z"
+  },
+  "튜립": {
+    "photo": "images/pixabay-10312078.jpg",
+    "photoTitle": "Pixabay (jggrz)",
+    "photoPage": "https://pixabay.com/ko/photos/%ED%8A%A4%EB%A6%BD%EB%82%98%EB%AC%B4-%EA%BD%83-%EC%8B%9D%EB%AC%BC%ED%95%99-%EC%9E%90%EC%97%B0-10312078/",
+    "source": "pixabay",
+    "foundAt": "2026-11-29T21:44:21.120Z"
   }
 }
