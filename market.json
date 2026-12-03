@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T22:47:35.657Z",
+  "updatedAt": "2026-12-03T22:39:55.713Z",
   "days": 5,
-  "totalItems": 107,
+  "totalItems": 112,
   "photoMissing": [],
   "items": {
     "국화": {
       "rank": 1,
-      "lastDate": "2026-12-03",
-      "qty": 35382,
-      "avgAmt": 10100,
+      "lastDate": "2026-12-04",
+      "qty": 52914,
+      "avgAmt": 3397,
       "tags": [
         "차분함",
         "감사"
@@ -22,9 +22,9 @@
     },
     "장미": {
       "rank": 2,
-      "lastDate": "2026-12-02",
-      "qty": 29627,
-      "avgAmt": 14224,
+      "lastDate": "2026-12-04",
+      "qty": 44189,
+      "avgAmt": 11709,
       "tags": [
         "로맨틱",
         "사랑",
@@ -39,9 +39,9 @@
     },
     "거베라": {
       "rank": 3,
-      "lastDate": "2026-12-02",
-      "qty": 24439,
-      "avgAmt": 4573,
+      "lastDate": "2026-12-04",
+      "qty": 35692,
+      "avgAmt": 4328,
       "tags": [
         "밝음",
         "축하"
@@ -55,9 +55,9 @@
     },
     "스톡크": {
       "rank": 4,
-      "lastDate": "2026-12-02",
-      "qty": 13145,
-      "avgAmt": 5664,
+      "lastDate": "2026-12-04",
+      "qty": 19800,
+      "avgAmt": 4656,
       "tags": [
         "밝음",
         "감사"
@@ -71,9 +71,9 @@
     },
     "리시안사스": {
       "rank": 5,
-      "lastDate": "2026-12-02",
-      "qty": 11725,
-      "avgAmt": 13312,
+      "lastDate": "2026-12-04",
+      "qty": 17206,
+      "avgAmt": 12398,
       "tags": [
         "우아함",
         "청순"
@@ -87,9 +87,9 @@
     },
     "칼라": {
       "rank": 6,
-      "lastDate": "2026-12-02",
-      "qty": 7075,
-      "avgAmt": 7892,
+      "lastDate": "2026-12-04",
+      "qty": 9544,
+      "avgAmt": 6822,
       "tags": [
         "우아함",
         "청순"
@@ -103,9 +103,9 @@
     },
     "유칼립투스": {
       "rank": 7,
-      "lastDate": "2026-12-02",
-      "qty": 6690,
-      "avgAmt": 4742,
+      "lastDate": "2026-12-04",
+      "qty": 9512,
+      "avgAmt": 2481,
       "tags": [
         "차분함"
       ],
@@ -118,9 +118,9 @@
     },
     "금어초": {
       "rank": 8,
-      "lastDate": "2026-12-02",
-      "qty": 5762,
-      "avgAmt": 3866,
+      "lastDate": "2026-12-04",
+      "qty": 8928,
+      "avgAmt": 4851,
       "tags": [
         "화려함",
         "밝음"
@@ -134,9 +134,9 @@
     },
     "프리지아": {
       "rank": 9,
-      "lastDate": "2026-12-02",
-      "qty": 5206,
-      "avgAmt": 3801,
+      "lastDate": "2026-12-04",
+      "qty": 8192,
+      "avgAmt": 3642,
       "tags": [
         "밝음",
         "청순"
@@ -150,9 +150,9 @@
     },
     "백합": {
       "rank": 10,
-      "lastDate": "2026-12-02",
-      "qty": 4315,
-      "avgAmt": 6253,
+      "lastDate": "2026-12-04",
+      "qty": 6809,
+      "avgAmt": 6894,
       "tags": [
         "우아함",
         "화려함"
@@ -166,9 +166,9 @@
     },
     "안시리움": {
       "rank": 11,
-      "lastDate": "2026-12-02",
-      "qty": 3481,
-      "avgAmt": 2395,
+      "lastDate": "2026-12-04",
+      "qty": 5858,
+      "avgAmt": 2004,
       "tags": [
         "화려함"
       ],
@@ -181,9 +181,9 @@
     },
     "라넌큘러스": {
       "rank": 12,
-      "lastDate": "2026-12-02",
-      "qty": 3285,
-      "avgAmt": 10991,
+      "lastDate": "2026-12-04",
+      "qty": 4971,
+      "avgAmt": 10559,
       "tags": [
         "화려함",
         "우아함"
@@ -195,27 +195,11 @@
       "photoTitle": "Pixabay (ArtTower)",
       "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%8B%A4%EB%B0%9C-%EA%BD%83%EB%93%A4-%EC%9E%A5%EB%AF%B8-%EA%BD%83%EA%BD%82%EC%9D%B4-142876/"
     },
-    "옥시페탈륨": {
-      "rank": 13,
-      "lastDate": "2026-12-02",
-      "qty": 3161,
-      "avgAmt": 13324,
-      "tags": [
-        "청순",
-        "로맨틱"
-      ],
-      "meaning": "날 데려가줘요",
-      "shelf": "어려움",
-      "tagSource": "ai",
-      "photo": "images/pixabay-4287128.jpg",
-      "photoTitle": "Pixabay (Couleur)",
-      "photoPage": "https://pixabay.com/ko/photos/%EB%B0%A4%EC%9D%98-%EC%97%AC%EC%99%95-4287128/"
-    },
     "편백": {
-      "rank": 14,
-      "lastDate": "2026-12-02",
-      "qty": 3028,
-      "avgAmt": 1943,
+      "rank": 13,
+      "lastDate": "2026-12-04",
+      "qty": 4830,
+      "avgAmt": 1873,
       "tags": [
         "차분함"
       ],
@@ -227,10 +211,10 @@
       "photoPage": "https://pixabay.com/ko/photos/%ED%88%AC%EC%9E%90-%EC%83%9D%EB%AA%85%EC%9D%98-%EB%82%98%EB%AC%B4-4910871/"
     },
     "안개": {
-      "rank": 15,
-      "lastDate": "2026-12-02",
-      "qty": 2671,
-      "avgAmt": 10236,
+      "rank": 14,
+      "lastDate": "2026-12-04",
+      "qty": 4140,
+      "avgAmt": 8248,
       "tags": [
         "청순",
         "로맨틱"
@@ -242,11 +226,42 @@
       "photoTitle": "Pixabay (friday2022)",
       "photoPage": "https://pixabay.com/ko/photos/%EC%97%AC%EC%84%B1-%EC%9E%90%EC%97%B0-%EC%95%84%EB%A6%84%EB%8B%A4%EC%9B%80-%EB%AA%A8%EB%8D%B8-7129432/"
     },
-    "델피니움": {
+    "옥시페탈륨": {
+      "rank": 15,
+      "lastDate": "2026-12-04",
+      "qty": 3844,
+      "avgAmt": 12254,
+      "tags": [
+        "청순",
+        "로맨틱"
+      ],
+      "meaning": "날 데려가줘요",
+      "shelf": "어려움",
+      "tagSource": "ai",
+      "photo": "images/pixabay-4287128.jpg",
+      "photoTitle": "Pixabay (Couleur)",
+      "photoPage": "https://pixabay.com/ko/photos/%EB%B0%A4%EC%9D%98-%EC%97%AC%EC%99%95-4287128/"
+    },
+    "노무라": {
       "rank": 16,
-      "lastDate": "2026-12-02",
-      "qty": 2474,
-      "avgAmt": 9019,
+      "lastDate": "2026-12-04",
+      "qty": 3720,
+      "avgAmt": 2676,
+      "tags": [
+        "차분함"
+      ],
+      "meaning": "",
+      "shelf": "쉬움",
+      "tagSource": "ai",
+      "photo": "images/pixabay-7256271.jpg",
+      "photoTitle": "Pixabay (REFLEX_PRODUCTION)",
+      "photoPage": "https://pixabay.com/ko/photos/%EB%8F%84%EB%A6%AC-%EC%A0%84%ED%86%B5%EC%A0%81%EC%9D%B8-%EC%9D%BC%EB%B3%B8-%EB%AC%B8-%EC%82%AC%ED%95%A0%EB%A6%B0-7256271/"
+    },
+    "델피니움": {
+      "rank": 17,
+      "lastDate": "2026-12-04",
+      "qty": 3660,
+      "avgAmt": 9575,
       "tags": [
         "청순",
         "우아함",
@@ -259,73 +274,11 @@
       "photoTitle": "제비고깔속",
       "photoPage": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%B9%84%EA%B3%A0%EA%B9%94%EC%86%8D"
     },
-    "석죽": {
-      "rank": 17,
-      "lastDate": "2026-12-02",
-      "qty": 2439,
-      "avgAmt": 4801,
-      "tags": [
-        "밝음",
-        "감사"
-      ],
-      "meaning": "순결한 사랑",
-      "shelf": "보통",
-      "tagSource": "ai",
-      "photo": "images/pixabay-3425606.jpg",
-      "photoTitle": "Pixabay (EllenChan)",
-      "photoPage": "https://pixabay.com/ko/photos/%ED%8C%A8-%EB%9E%AD%EC%9D%B4-%EA%BD%83-%EC%9E%90%EC%97%B0-%EA%B3%B5%EC%9E%A5-%EA%BD%83-3425606/"
-    },
-    "노무라": {
-      "rank": 18,
-      "lastDate": "2026-12-02",
-      "qty": 2425,
-      "avgAmt": 2377,
-      "tags": [
-        "차분함"
-      ],
-      "meaning": "",
-      "shelf": "쉬움",
-      "tagSource": "ai",
-      "photo": "images/pixabay-7256271.jpg",
-      "photoTitle": "Pixabay (REFLEX_PRODUCTION)",
-      "photoPage": "https://pixabay.com/ko/photos/%EB%8F%84%EB%A6%AC-%EC%A0%84%ED%86%B5%EC%A0%81%EC%9D%B8-%EC%9D%BC%EB%B3%B8-%EB%AC%B8-%EC%82%AC%ED%95%A0%EB%A6%B0-7256271/"
-    },
-    "엽란": {
-      "rank": 19,
-      "lastDate": "2026-12-02",
-      "qty": 2355,
-      "avgAmt": 1019,
-      "tags": [
-        "차분함"
-      ],
-      "meaning": "견고",
-      "shelf": "쉬움",
-      "tagSource": "ai",
-      "photo": "images/pixabay-2197679.jpg",
-      "photoTitle": "Pixabay (EvgeniT)",
-      "photoPage": "https://pixabay.com/ko/photos/%ED%91%B8%EB%A5%B8-%EA%BD%83-%EC%9D%B4%EC%8A%AC-%EB%AC%BC%EB%B0%A9%EC%9A%B8-%EC%A0%96%EC%9D%80-2197679/"
-    },
-    "공작초": {
-      "rank": 20,
-      "lastDate": "2026-12-02",
-      "qty": 2306,
-      "avgAmt": 8297,
-      "tags": [
-        "청순",
-        "밝음"
-      ],
-      "meaning": "안개 같은 사랑",
-      "shelf": "보통",
-      "tagSource": "ai",
-      "photo": "images/pixabay-7975358.jpg",
-      "photoTitle": "Pixabay (ignartonosbg)",
-      "photoPage": "https://pixabay.com/ko/photos/%EB%82%98%EB%AD%87%EC%9E%8E-%EC%8B%9D%EB%AC%BC-%EC%B9%BC%EB%9D%BC-%ED%85%8C%EC%95%84-7975358/"
-    },
     "절지": {
-      "rank": 21,
-      "lastDate": "2026-12-02",
-      "qty": 2301,
-      "avgAmt": 6837,
+      "rank": 18,
+      "lastDate": "2026-12-04",
+      "qty": 3653,
+      "avgAmt": 4872,
       "tags": [
         "차분함",
         "화려함"
@@ -337,11 +290,43 @@
       "photoTitle": "Pixabay (44528033)",
       "photoPage": "https://pixabay.com/ko/photos/%EA%B0%9C%EB%AF%B8-%EA%B3%A4%EC%B6%A9-%EB%94%B1%EC%A0%95%EB%B2%8C%EB%A0%88-%EA%B3%A4%EC%B6%A9-9061666/"
     },
+    "석죽": {
+      "rank": 19,
+      "lastDate": "2026-12-04",
+      "qty": 3527,
+      "avgAmt": 4395,
+      "tags": [
+        "밝음",
+        "감사"
+      ],
+      "meaning": "순결한 사랑",
+      "shelf": "보통",
+      "tagSource": "ai",
+      "photo": "images/pixabay-3425606.jpg",
+      "photoTitle": "Pixabay (EllenChan)",
+      "photoPage": "https://pixabay.com/ko/photos/%ED%8C%A8-%EB%9E%AD%EC%9D%B4-%EA%BD%83-%EC%9E%90%EC%97%B0-%EA%B3%B5%EC%9E%A5-%EA%BD%83-3425606/"
+    },
+    "공작초": {
+      "rank": 20,
+      "lastDate": "2026-12-04",
+      "qty": 3459,
+      "avgAmt": 8366,
+      "tags": [
+        "청순",
+        "밝음"
+      ],
+      "meaning": "안개 같은 사랑",
+      "shelf": "보통",
+      "tagSource": "ai",
+      "photo": "images/pixabay-7975358.jpg",
+      "photoTitle": "Pixabay (ignartonosbg)",
+      "photoPage": "https://pixabay.com/ko/photos/%EB%82%98%EB%AD%87%EC%9E%8E-%EC%8B%9D%EB%AC%BC-%EC%B9%BC%EB%9D%BC-%ED%85%8C%EC%95%84-7975358/"
+    },
     "캐모마일": {
-      "rank": 22,
-      "lastDate": "2026-12-03",
-      "qty": 2269,
-      "avgAmt": 2767,
+      "rank": 21,
+      "lastDate": "2026-12-04",
+      "qty": 3110,
+      "avgAmt": 5524,
       "tags": [
         "밝음",
         "차분함"
@@ -354,10 +339,10 @@
       "photoPage": "https://ko.wikipedia.org/wiki/%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC"
     },
     "스타티스": {
-      "rank": 23,
-      "lastDate": "2026-12-02",
-      "qty": 1917,
-      "avgAmt": 10823,
+      "rank": 22,
+      "lastDate": "2026-12-04",
+      "qty": 3023,
+      "avgAmt": 11220,
       "tags": [
         "차분함",
         "감사"
@@ -369,74 +354,26 @@
       "photoTitle": "Pixabay (Nick_the_Photographer)",
       "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EC%8B%9D%EB%AC%BC-%EC%9D%BC%EB%AA%B0-%EC%95%BC%EC%83%9D%ED%99%94-6201439/"
     },
-    "보리사초": {
-      "rank": 24,
-      "lastDate": "2026-12-03",
-      "qty": 1836,
-      "avgAmt": 3000,
+    "엽란": {
+      "rank": 23,
+      "lastDate": "2026-12-04",
+      "qty": 2845,
+      "avgAmt": 1070,
       "tags": [
         "차분함"
       ],
-      "meaning": "",
+      "meaning": "견고",
       "shelf": "쉬움",
       "tagSource": "ai",
-      "photo": "images/pixabay-100263.jpg",
-      "photoTitle": "Pixabay (realworkhard)",
-      "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83-%EC%96%91%EA%B7%80%EB%B9%84-%EB%B6%84%EC%95%BC-%EB%B9%A8%EA%B0%84-%EA%BD%83-100263/"
-    },
-    "천일홍": {
-      "rank": 25,
-      "lastDate": "2026-12-02",
-      "qty": 1744,
-      "avgAmt": 4647,
-      "tags": [
-        "로맨틱",
-        "차분함"
-      ],
-      "meaning": "변치 않는 사랑",
-      "shelf": "쉬움",
-      "tagSource": "ai",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2230_-_Salzburg_-_Flowers.JPG/330px-2230_-_Salzburg_-_Flowers.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoTitle": "천일홍",
-      "photoPage": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%9D%BC%ED%99%8D"
-    },
-    "시레네": {
-      "rank": 26,
-      "lastDate": "2026-12-02",
-      "qty": 1687,
-      "avgAmt": 8908,
-      "tags": [
-        "청순",
-        "밝음"
-      ],
-      "meaning": "함께 있어주세요",
-      "shelf": "어려움",
-      "tagSource": "ai",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/White_Brine_cheese_cubes.jpg/330px-White_Brine_cheese_cubes.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoTitle": "시레네",
-      "photoPage": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%A0%88%EB%84%A4"
-    },
-    "호접란": {
-      "rank": 27,
-      "lastDate": "2026-12-02",
-      "qty": 1648,
-      "avgAmt": 10919,
-      "tags": [
-        "우아함",
-        "축하"
-      ],
-      "meaning": "행운이 돌아옴",
-      "shelf": "쉬움",
-      "tagSource": "ai",
-      "photo": "images/pixabay-7985587.jpg",
-      "photoTitle": "Pixabay (Wunderphotos1951)",
-      "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EB%82%98%EB%B0%A9-%EB%82%9C%EC%B4%88-%ED%9D%B0%EC%83%89-%EA%BD%83-7985587/"
+      "photo": "images/pixabay-2197679.jpg",
+      "photoTitle": "Pixabay (EvgeniT)",
+      "photoPage": "https://pixabay.com/ko/photos/%ED%91%B8%EB%A5%B8-%EA%BD%83-%EC%9D%B4%EC%8A%AC-%EB%AC%BC%EB%B0%A9%EC%9A%B8-%EC%A0%96%EC%9D%80-2197679/"
     },
     "루스커스": {
-      "rank": 28,
-      "lastDate": "2026-12-02",
-      "qty": 1539,
-      "avgAmt": 1418,
+      "rank": 24,
+      "lastDate": "2026-12-04",
+      "qty": 2606,
+      "avgAmt": 1016,
       "tags": [
         "차분함",
         "우아함"
@@ -448,11 +385,58 @@
       "photoTitle": "Pixabay (Marjonhorn)",
       "photoPage": "https://pixabay.com/ko/photos/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EB%B9%A8%EA%B0%84-%EA%BD%83-%EC%8B%9D%EB%AC%BC-%EA%BD%83-7577002/"
     },
+    "보리사초": {
+      "rank": 25,
+      "lastDate": "2026-12-04",
+      "qty": 2599,
+      "avgAmt": 4172,
+      "tags": [
+        "차분함"
+      ],
+      "meaning": "",
+      "shelf": "쉬움",
+      "tagSource": "ai",
+      "photo": "images/pixabay-100263.jpg",
+      "photoTitle": "Pixabay (realworkhard)",
+      "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83-%EC%96%91%EA%B7%80%EB%B9%84-%EB%B6%84%EC%95%BC-%EB%B9%A8%EA%B0%84-%EA%BD%83-100263/"
+    },
+    "시레네": {
+      "rank": 26,
+      "lastDate": "2026-12-04",
+      "qty": 2330,
+      "avgAmt": 6770,
+      "tags": [
+        "청순",
+        "밝음"
+      ],
+      "meaning": "함께 있어주세요",
+      "shelf": "어려움",
+      "tagSource": "ai",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/White_Brine_cheese_cubes.jpg/330px-White_Brine_cheese_cubes.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoTitle": "시레네",
+      "photoPage": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%A0%88%EB%84%A4"
+    },
+    "천일홍": {
+      "rank": 27,
+      "lastDate": "2026-12-04",
+      "qty": 2195,
+      "avgAmt": 9957,
+      "tags": [
+        "로맨틱",
+        "차분함"
+      ],
+      "meaning": "변치 않는 사랑",
+      "shelf": "쉬움",
+      "tagSource": "ai",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2230_-_Salzburg_-_Flowers.JPG/330px-2230_-_Salzburg_-_Flowers.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoTitle": "천일홍",
+      "photoPage": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%9D%BC%ED%99%8D"
+    },
     "스카비오사": {
-      "rank": 29,
-      "lastDate": "2026-12-02",
-      "qty": 1432,
-      "avgAmt": 4378,
+      "rank": 28,
+      "lastDate": "2026-12-04",
+      "qty": 2005,
+      "avgAmt": 3980,
       "tags": [
         "청순",
         "차분함"
@@ -465,10 +449,10 @@
       "photoPage": "https://pixabay.com/ko/photos/%EB%82%98%EB%B9%84-%EB%82%A0%EA%B0%9C-%EB%A7%A4%ED%81%AC%EB%A1%9C-%EC%9E%90%EC%97%B0-10382130/"
     },
     "아미초": {
-      "rank": 30,
-      "lastDate": "2026-12-02",
-      "qty": 1397,
-      "avgAmt": 6153,
+      "rank": 29,
+      "lastDate": "2026-12-04",
+      "qty": 1993,
+      "avgAmt": 5074,
       "tags": [
         "청순",
         "차분함"
@@ -479,6 +463,22 @@
       "photo": "images/pixabay-1936639.jpg",
       "photoTitle": "Pixabay (12019)",
       "photoPage": "https://pixabay.com/ko/photos/%EB%86%8D%EC%9E%A5-%EC%98%A4%ED%95%98%EC%9D%B4%EC%98%A4-%EC%95%84%EB%AF%B8%EC%89%AC-%ED%95%98%EB%8A%98-1936639/"
+    },
+    "심비디움": {
+      "rank": 30,
+      "lastDate": "2026-12-04",
+      "qty": 1943,
+      "avgAmt": 3323,
+      "tags": [
+        "우아함",
+        "화려함"
+      ],
+      "meaning": "귀부인",
+      "shelf": "쉬움",
+      "tagSource": "ai",
+      "photo": "images/pixabay-3778816.jpg",
+      "photoTitle": "Pixabay (anncapictures)",
+      "photoPage": "https://pixabay.com/ko/photos/%EB%82%9C%EC%B4%88-%EA%BD%83%EB%93%A4-%EC%98%A4%EB%A0%8C%EC%A7%80-%EA%BD%83-%EA%BD%83%EC%9E%8E-3778816/"
     }
   }
 }
