@@ -252,5 +252,12 @@
     "photoPage": "https://pixabay.com/ko/photos/%EB%82%98%EB%B9%84-%EB%82%A0%EA%B0%9C-%EB%A7%A4%ED%81%AC%EB%A1%9C-%EC%9E%90%EC%97%B0-10382130/",
     "source": "pixabay",
     "foundAt": "2026-11-30T21:55:02.584Z"
+  },
+  "마가렛": {
+    "photo": "images/pixabay-8302324.jpg",
+    "photoTitle": "Pixabay (Nennieinszweidrei)",
+    "photoPage": "https://pixabay.com/ko/photos/%EB%8D%B0%EC%9D%B4%EC%A7%80-%ED%9D%B0%EC%83%89-%EA%BD%83-%EA%BD%83%EC%9E%8E-8302324/",
+    "source": "pixabay",
+    "foundAt": "2026-12-04T21:50:36.173Z"
   }
 }
