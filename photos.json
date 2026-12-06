@@ -259,5 +259,19 @@
     "photoPage": "https://pixabay.com/ko/photos/%EB%8D%B0%EC%9D%B4%EC%A7%80-%ED%9D%B0%EC%83%89-%EA%BD%83-%EA%BD%83%EC%9E%8E-8302324/",
     "source": "pixabay",
     "foundAt": "2026-12-04T21:50:36.173Z"
+  },
+  "남천": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nandina_domestica2.JPG/330px-Nandina_domestica2.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photoTitle": "남천 (식물)",
+    "photoPage": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%B2%9C_(%EC%8B%9D%EB%AC%BC)",
+    "source": "wikipedia",
+    "foundAt": "2026-12-06T21:45:21.024Z"
+  },
+  "열매": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fruit_Basket.jpg/330px-Fruit_Basket.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photoTitle": "열매",
+    "photoPage": "https://ko.wikipedia.org/wiki/%EC%97%B4%EB%A7%A4",
+    "source": "wikipedia",
+    "foundAt": "2026-12-06T21:45:21.097Z"
   }
 }
