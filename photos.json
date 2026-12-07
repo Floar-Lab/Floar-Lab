@@ -273,5 +273,12 @@
     "photoPage": "https://ko.wikipedia.org/wiki/%EC%97%B4%EB%A7%A4",
     "source": "wikipedia",
     "foundAt": "2026-12-06T21:45:21.097Z"
+  },
+  "알스트메리아": {
+    "photo": "images/pixabay-7374683.jpg",
+    "photoTitle": "Pixabay (Marjonhorn)",
+    "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EA%BD%83%EC%9E%8E-%EC%8B%9D%EB%AC%BC-7374683/",
+    "source": "pixabay",
+    "foundAt": "2026-12-07T21:56:48.734Z"
   }
 }
