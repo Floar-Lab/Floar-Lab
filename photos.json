@@ -280,5 +280,12 @@
     "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EA%BD%83%EC%9E%8E-%EC%8B%9D%EB%AC%BC-7374683/",
     "source": "pixabay",
     "foundAt": "2026-12-07T21:56:48.734Z"
+  },
+  "캄파눌라": {
+    "photo": "images/pixabay-6574079.jpg",
+    "photoTitle": "Pixabay (JoshuaWoroniecki)",
+    "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EB%B6%84%EC%95%BC-%EC%9D%BC%EB%AA%B0-%ED%95%B4%EB%8F%8B%EC%9D%B4-6574079/",
+    "source": "pixabay",
+    "foundAt": "2026-12-11T22:02:51.890Z"
   }
 }
