@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:02:51.891Z",
+  "updatedAt": "2026-12-12T22:05:07.065Z",
   "days": 5,
   "totalItems": 99,
   "photoMissing": [],
@@ -24,7 +24,7 @@
     "국화": {
       "rank": 2,
       "lastDate": "2026-12-11",
-      "qty": 21767,
+      "qty": 21167,
       "avgAmt": 3327,
       "tags": [
         "차분함",
@@ -40,7 +40,7 @@
     "거베라": {
       "rank": 3,
       "lastDate": "2026-12-11",
-      "qty": 20979,
+      "qty": 20671,
       "avgAmt": 3866,
       "tags": [
         "밝음",
@@ -56,7 +56,7 @@
     "리시안사스": {
       "rank": 4,
       "lastDate": "2026-12-11",
-      "qty": 9049,
+      "qty": 9043,
       "avgAmt": 20508,
       "tags": [
         "우아함",
@@ -72,7 +72,7 @@
     "금어초": {
       "rank": 5,
       "lastDate": "2026-12-11",
-      "qty": 6319,
+      "qty": 6161,
       "avgAmt": 3150,
       "tags": [
         "화려함",
@@ -88,7 +88,7 @@
     "스톡크": {
       "rank": 6,
       "lastDate": "2026-12-11",
-      "qty": 6135,
+      "qty": 6084,
       "avgAmt": 4520,
       "tags": [
         "밝음",
@@ -120,7 +120,7 @@
     "프리지아": {
       "rank": 8,
       "lastDate": "2026-12-11",
-      "qty": 4005,
+      "qty": 3985,
       "avgAmt": 5245,
       "tags": [
         "밝음",
@@ -168,7 +168,7 @@
     "안시리움": {
       "rank": 11,
       "lastDate": "2026-12-11",
-      "qty": 3153,
+      "qty": 3057,
       "avgAmt": 2796,
       "tags": [
         "화려함"
@@ -261,7 +261,7 @@
     "옥시페탈륨": {
       "rank": 17,
       "lastDate": "2026-12-11",
-      "qty": 1636,
+      "qty": 1624,
       "avgAmt": 8350,
       "tags": [
         "청순",
@@ -324,7 +324,7 @@
     "델피니움": {
       "rank": 21,
       "lastDate": "2026-12-11",
-      "qty": 1200,
+      "qty": 1117,
       "avgAmt": 3719,
       "tags": [
         "청순",
@@ -338,24 +338,8 @@
       "photoTitle": "제비고깔속",
       "photoPage": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%B9%84%EA%B3%A0%EA%B9%94%EC%86%8D"
     },
-    "석죽": {
-      "rank": 22,
-      "lastDate": "2026-12-11",
-      "qty": 1090,
-      "avgAmt": 5696,
-      "tags": [
-        "밝음",
-        "감사"
-      ],
-      "meaning": "순결한 사랑",
-      "shelf": "보통",
-      "tagSource": "ai",
-      "photo": "images/pixabay-3425606.jpg",
-      "photoTitle": "Pixabay (EllenChan)",
-      "photoPage": "https://pixabay.com/ko/photos/%ED%8C%A8-%EB%9E%AD%EC%9D%B4-%EA%BD%83-%EC%9E%90%EC%97%B0-%EA%B3%B5%EC%9E%A5-%EA%BD%83-3425606/"
-    },
     "심비디움": {
-      "rank": 23,
+      "rank": 22,
       "lastDate": "2026-12-11",
       "qty": 1079,
       "avgAmt": 2987,
@@ -369,6 +353,22 @@
       "photo": "images/pixabay-3778816.jpg",
       "photoTitle": "Pixabay (anncapictures)",
       "photoPage": "https://pixabay.com/ko/photos/%EB%82%9C%EC%B4%88-%EA%BD%83%EB%93%A4-%EC%98%A4%EB%A0%8C%EC%A7%80-%EA%BD%83-%EA%BD%83%EC%9E%8E-3778816/"
+    },
+    "석죽": {
+      "rank": 23,
+      "lastDate": "2026-12-11",
+      "qty": 1075,
+      "avgAmt": 5696,
+      "tags": [
+        "밝음",
+        "감사"
+      ],
+      "meaning": "순결한 사랑",
+      "shelf": "보통",
+      "tagSource": "ai",
+      "photo": "images/pixabay-3425606.jpg",
+      "photoTitle": "Pixabay (EllenChan)",
+      "photoPage": "https://pixabay.com/ko/photos/%ED%8C%A8-%EB%9E%AD%EC%9D%B4-%EA%BD%83-%EC%9E%90%EC%97%B0-%EA%B3%B5%EC%9E%A5-%EA%BD%83-3425606/"
     },
     "알스트메리아": {
       "rank": 24,
