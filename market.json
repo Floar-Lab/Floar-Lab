@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-15T22:10:36.888Z",
+  "updatedAt": "2026-12-16T21:35:08.853Z",
   "days": 5,
   "totalItems": 44,
-  "photoMissing": [
-    "다알리아"
-  ],
+  "photoMissing": [],
   "items": {
     "장미": {
       "rank": 1,
       "lastDate": "2026-12-14",
-      "qty": 13856,
+      "qty": 13838,
       "avgAmt": 15152,
       "tags": [
         "로맨틱",
@@ -58,7 +56,7 @@
     "국화": {
       "rank": 4,
       "lastDate": "2026-12-14",
-      "qty": 3370,
+      "qty": 3257,
       "avgAmt": 4257,
       "tags": [
         "차분함",
@@ -349,7 +347,7 @@
       "rank": 22,
       "lastDate": "2026-12-14",
       "qty": 249,
-      "avgAmt": 5093,
+      "avgAmt": 5245,
       "tags": [
         "밝음",
         "차분함"
@@ -373,9 +371,9 @@
       "meaning": "화려함",
       "shelf": "어려움",
       "tagSource": "ai",
-      "photo": "",
-      "photoTitle": "",
-      "photoPage": ""
+      "photo": "images/pixabay-10449837.jpg",
+      "photoTitle": "Pixabay (Nennieinszweidrei)",
+      "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%AC%B4%EB%A6%87-%EB%85%B8%EB%9E%80%EC%83%89-%EB%B9%A8%EA%B0%84%EC%83%89-%EC%A3%BC%ED%99%A9%EC%83%89-10449837/"
     },
     "맨드라미": {
       "rank": 24,

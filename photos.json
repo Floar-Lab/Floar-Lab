@@ -350,5 +350,12 @@
     "photoPage": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%9E%91%EC%BD%94%EC%97%90%EC%86%8D",
     "source": "wikipedia",
     "foundAt": "2026-12-15T22:10:36.887Z"
+  },
+  "다알리아": {
+    "photo": "images/pixabay-10449837.jpg",
+    "photoTitle": "Pixabay (Nennieinszweidrei)",
+    "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%AC%B4%EB%A6%87-%EB%85%B8%EB%9E%80%EC%83%89-%EB%B9%A8%EA%B0%84%EC%83%89-%EC%A3%BC%ED%99%A9%EC%83%89-10449837/",
+    "source": "pixabay",
+    "foundAt": "2026-12-16T21:35:08.852Z"
   }
 }
