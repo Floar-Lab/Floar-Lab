@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:30:50.830Z",
+  "updatedAt": "2026-12-19T21:26:51.902Z",
   "days": 5,
   "totalItems": 93,
   "photoMissing": [],
@@ -7,7 +7,7 @@
     "장미": {
       "rank": 1,
       "lastDate": "2026-12-18",
-      "qty": 28237,
+      "qty": 28191,
       "avgAmt": 15520,
       "tags": [
         "로맨틱",
@@ -182,7 +182,7 @@
     "라넌큘러스": {
       "rank": 12,
       "lastDate": "2026-12-18",
-      "qty": 2455,
+      "qty": 2449,
       "avgAmt": 12833,
       "tags": [
         "화려함",
@@ -451,25 +451,8 @@
       "photoTitle": "Pixabay (REFLEX_PRODUCTION)",
       "photoPage": "https://pixabay.com/ko/photos/%EB%8F%84%EB%A6%AC-%EC%A0%84%ED%86%B5%EC%A0%81%EC%9D%B8-%EC%9D%BC%EB%B3%B8-%EB%AC%B8-%EC%82%AC%ED%95%A0%EB%A6%B0-7256271/"
     },
-    "캄파눌라": {
-      "rank": 29,
-      "lastDate": "2026-12-18",
-      "qty": 618,
-      "avgAmt": 13160,
-      "tags": [
-        "청순",
-        "사랑",
-        "차분함"
-      ],
-      "meaning": "변치 않는 사랑",
-      "shelf": "보통",
-      "tagSource": "ai",
-      "photo": "images/pixabay-6574079.jpg",
-      "photoTitle": "Pixabay (JoshuaWoroniecki)",
-      "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EB%B6%84%EC%95%BC-%EC%9D%BC%EB%AA%B0-%ED%95%B4%EB%8F%8B%EC%9D%B4-6574079/"
-    },
     "아미초": {
-      "rank": 30,
+      "rank": 29,
       "lastDate": "2026-12-18",
       "qty": 615,
       "avgAmt": 11850,
@@ -483,6 +466,23 @@
       "photo": "images/pixabay-1936639.jpg",
       "photoTitle": "Pixabay (12019)",
       "photoPage": "https://pixabay.com/ko/photos/%EB%86%8D%EC%9E%A5-%EC%98%A4%ED%95%98%EC%9D%B4%EC%98%A4-%EC%95%84%EB%AF%B8%EC%89%AC-%ED%95%98%EB%8A%98-1936639/"
+    },
+    "캄파눌라": {
+      "rank": 30,
+      "lastDate": "2026-12-18",
+      "qty": 608,
+      "avgAmt": 13160,
+      "tags": [
+        "청순",
+        "사랑",
+        "차분함"
+      ],
+      "meaning": "변치 않는 사랑",
+      "shelf": "보통",
+      "tagSource": "ai",
+      "photo": "images/pixabay-6574079.jpg",
+      "photoTitle": "Pixabay (JoshuaWoroniecki)",
+      "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EB%B6%84%EC%95%BC-%EC%9D%BC%EB%AA%B0-%ED%95%B4%EB%8F%8B%EC%9D%B4-6574079/"
     }
   }
 }
