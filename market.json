@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T21:31:07.774Z",
+  "updatedAt": "2026-12-23T21:34:18.328Z",
   "days": 5,
-  "totalItems": 47,
+  "totalItems": 44,
   "photoMissing": [],
   "items": {
     "장미": {
       "rank": 1,
       "lastDate": "2026-12-21",
-      "qty": 14759,
+      "qty": 14708,
       "avgAmt": 12871,
       "tags": [
         "로맨틱",
@@ -24,7 +24,7 @@
     "거베라": {
       "rank": 2,
       "lastDate": "2026-12-21",
-      "qty": 11995,
+      "qty": 11983,
       "avgAmt": 11010,
       "tags": [
         "밝음",
@@ -40,7 +40,7 @@
     "리시안사스": {
       "rank": 3,
       "lastDate": "2026-12-21",
-      "qty": 6992,
+      "qty": 6921,
       "avgAmt": 17747,
       "tags": [
         "우아함",
@@ -119,7 +119,7 @@
     "국화": {
       "rank": 8,
       "lastDate": "2026-12-21",
-      "qty": 1571,
+      "qty": 1539,
       "avgAmt": 7025,
       "tags": [
         "차분함",
@@ -197,25 +197,8 @@
       "photoTitle": "Pixabay (HansLinde)",
       "photoPage": "https://pixabay.com/ko/photos/%ED%94%84%EB%A6%AC%EC%A7%80%EC%95%84-%EA%BD%83%EB%93%A4-%EC%8B%9D%EB%AC%BC-%EB%85%B8%EB%9E%80-%EA%BD%83-5985152/"
     },
-    "델피니움": {
-      "rank": 13,
-      "lastDate": "2026-12-21",
-      "qty": 434,
-      "avgAmt": 8068,
-      "tags": [
-        "청순",
-        "우아함",
-        "밝음"
-      ],
-      "meaning": "당신을 행복하게 해줄게요",
-      "shelf": "어려움",
-      "tagSource": "ai",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Delphinium_elatum_var._palmatifidum_as_Delphinium_intermedium_var._palmatifidum_by_S._A._Drake._Edwards%27s_Botanical_Register_vol._24%2C_t._38_%281838%29.tif/lossless-page1-330px-Delphinium_elatum_var._palmatifidum_as_Delphinium_intermedium_var._palmatifidum_by_S._A._Drake._Edwards%27s_Botanical_Register_vol._24%2C_t._38_%281838%29.tif.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoTitle": "제비고깔속",
-      "photoPage": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%B9%84%EA%B3%A0%EA%B9%94%EC%86%8D"
-    },
     "심비디움": {
-      "rank": 14,
+      "rank": 13,
       "lastDate": "2026-12-21",
       "qty": 394,
       "avgAmt": 4740,
@@ -231,7 +214,7 @@
       "photoPage": "https://pixabay.com/ko/photos/%EB%82%9C%EC%B4%88-%EA%BD%83%EB%93%A4-%EC%98%A4%EB%A0%8C%EC%A7%80-%EA%BD%83-%EA%BD%83%EC%9E%8E-3778816/"
     },
     "캄파눌라": {
-      "rank": 15,
+      "rank": 14,
       "lastDate": "2026-12-21",
       "qty": 383,
       "avgAmt": 13110,
@@ -246,6 +229,23 @@
       "photo": "images/pixabay-6574079.jpg",
       "photoTitle": "Pixabay (JoshuaWoroniecki)",
       "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EB%B6%84%EC%95%BC-%EC%9D%BC%EB%AA%B0-%ED%95%B4%EB%8F%8B%EC%9D%B4-6574079/"
+    },
+    "델피니움": {
+      "rank": 15,
+      "lastDate": "2026-12-21",
+      "qty": 378,
+      "avgAmt": 8068,
+      "tags": [
+        "청순",
+        "우아함",
+        "밝음"
+      ],
+      "meaning": "당신을 행복하게 해줄게요",
+      "shelf": "어려움",
+      "tagSource": "ai",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Delphinium_elatum_var._palmatifidum_as_Delphinium_intermedium_var._palmatifidum_by_S._A._Drake._Edwards%27s_Botanical_Register_vol._24%2C_t._38_%281838%29.tif/lossless-page1-330px-Delphinium_elatum_var._palmatifidum_as_Delphinium_intermedium_var._palmatifidum_by_S._A._Drake._Edwards%27s_Botanical_Register_vol._24%2C_t._38_%281838%29.tif.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoTitle": "제비고깔속",
+      "photoPage": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%B9%84%EA%B3%A0%EA%B9%94%EC%86%8D"
     },
     "석죽": {
       "rank": 16,
