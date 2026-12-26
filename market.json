@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-25T21:33:24.184Z",
+  "updatedAt": "2026-12-26T21:29:07.632Z",
   "days": 5,
   "totalItems": 103,
   "photoMissing": [],
   "items": {
     "국화": {
       "rank": 1,
-      "lastDate": "2026-12-25",
-      "qty": 40812,
-      "avgAmt": 4891,
+      "lastDate": "2026-12-26",
+      "qty": 40745,
+      "avgAmt": 2500,
       "tags": [
         "차분함",
         "감사"
@@ -55,9 +55,9 @@
     },
     "리시안사스": {
       "rank": 4,
-      "lastDate": "2026-12-25",
-      "qty": 12245,
-      "avgAmt": 13906,
+      "lastDate": "2026-12-26",
+      "qty": 12278,
+      "avgAmt": 7906,
       "tags": [
         "우아함",
         "청순"
@@ -103,9 +103,9 @@
     },
     "유칼립투스": {
       "rank": 7,
-      "lastDate": "2026-12-25",
-      "qty": 8461,
-      "avgAmt": 3417,
+      "lastDate": "2026-12-26",
+      "qty": 8509,
+      "avgAmt": 2020,
       "tags": [
         "차분함"
       ],
@@ -119,7 +119,7 @@
     "백합": {
       "rank": 8,
       "lastDate": "2026-12-25",
-      "qty": 7643,
+      "qty": 7629,
       "avgAmt": 7399,
       "tags": [
         "우아함",
@@ -183,7 +183,7 @@
     "라넌큘러스": {
       "rank": 12,
       "lastDate": "2026-12-25",
-      "qty": 4056,
+      "qty": 4040,
       "avgAmt": 13215,
       "tags": [
         "화려함",
@@ -245,9 +245,9 @@
     },
     "델피니움": {
       "rank": 16,
-      "lastDate": "2026-12-25",
-      "qty": 2844,
-      "avgAmt": 5054,
+      "lastDate": "2026-12-26",
+      "qty": 2869,
+      "avgAmt": 3120,
       "tags": [
         "청순",
         "우아함",
@@ -262,9 +262,9 @@
     },
     "안시리움": {
       "rank": 17,
-      "lastDate": "2026-12-25",
-      "qty": 2767,
-      "avgAmt": 3233,
+      "lastDate": "2026-12-26",
+      "qty": 2798,
+      "avgAmt": 1700,
       "tags": [
         "화려함"
       ],
@@ -309,9 +309,9 @@
     },
     "시레네": {
       "rank": 20,
-      "lastDate": "2026-12-25",
-      "qty": 1865,
-      "avgAmt": 8847,
+      "lastDate": "2026-12-26",
+      "qty": 1911,
+      "avgAmt": 6000,
       "tags": [
         "청순",
         "밝음"
@@ -373,8 +373,8 @@
     "옥시페탈륨": {
       "rank": 24,
       "lastDate": "2026-12-25",
-      "qty": 1688,
-      "avgAmt": 15459,
+      "qty": 1693,
+      "avgAmt": 15652,
       "tags": [
         "청순",
         "로맨틱"
@@ -386,24 +386,8 @@
       "photoTitle": "Pixabay (Couleur)",
       "photoPage": "https://pixabay.com/ko/photos/%EB%B0%A4%EC%9D%98-%EC%97%AC%EC%99%95-4287128/"
     },
-    "절지": {
-      "rank": 25,
-      "lastDate": "2026-12-25",
-      "qty": 1490,
-      "avgAmt": 2304,
-      "tags": [
-        "차분함",
-        "화려함"
-      ],
-      "meaning": "",
-      "shelf": "쉬움",
-      "tagSource": "ai",
-      "photo": "images/pixabay-9061666.jpg",
-      "photoTitle": "Pixabay (44528033)",
-      "photoPage": "https://pixabay.com/ko/photos/%EA%B0%9C%EB%AF%B8-%EA%B3%A4%EC%B6%A9-%EB%94%B1%EC%A0%95%EB%B2%8C%EB%A0%88-%EA%B3%A4%EC%B6%A9-9061666/"
-    },
     "알스트메리아": {
-      "rank": 26,
+      "rank": 25,
       "lastDate": "2026-12-25",
       "qty": 1469,
       "avgAmt": 8165,
@@ -418,6 +402,22 @@
       "photo": "images/pixabay-7374683.jpg",
       "photoTitle": "Pixabay (Marjonhorn)",
       "photoPage": "https://pixabay.com/ko/photos/%EA%BD%83%EB%93%A4-%EA%BD%83%EC%9E%8E-%EC%8B%9D%EB%AC%BC-7374683/"
+    },
+    "절지": {
+      "rank": 26,
+      "lastDate": "2026-12-25",
+      "qty": 1450,
+      "avgAmt": 2304,
+      "tags": [
+        "차분함",
+        "화려함"
+      ],
+      "meaning": "",
+      "shelf": "쉬움",
+      "tagSource": "ai",
+      "photo": "images/pixabay-9061666.jpg",
+      "photoTitle": "Pixabay (44528033)",
+      "photoPage": "https://pixabay.com/ko/photos/%EA%B0%9C%EB%AF%B8-%EA%B3%A4%EC%B6%A9-%EB%94%B1%EC%A0%95%EB%B2%8C%EB%A0%88-%EA%B3%A4%EC%B6%A9-9061666/"
     },
     "호접란": {
       "rank": 27,
